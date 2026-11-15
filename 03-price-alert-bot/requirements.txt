@@ -1,0 +1,2 @@
+realmarketapi-python-sdk-beta>=0.1.0b2
+httpx>=0.27,<1

@@ -1,0 +1,18 @@
+:root { color-scheme: dark; font-family: Inter, system-ui, sans-serif; background: #0b0c18; color: #e5e7ff; }
+body { margin: 0; }
+main { max-width: 1240px; margin: 0 auto; padding: 28px 36px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+h1 { font-size: 22px; margin: 0; letter-spacing: -.01em; }
+nav { display: flex; gap: 8px; }
+nav button { background: #15172b; color: #9ca3c8; border: 1px solid #262948; border-radius: 10px; padding: 8px 16px; font: 600 14px inherit; cursor: pointer; }
+nav button.active { background: #6366f1; border-color: #6366f1; color: #fff; }
+.price { display: flex; align-items: baseline; gap: 16px; margin: 26px 0 14px; }
+.price .symbol { color: #a5a8ff; font-weight: 600; }
+.price strong { font-size: 44px; letter-spacing: -.02em; }
+.up { color: #4ade80; } .down { color: #f87171; }
+.chart { height: 430px; background: #101227; border: 1px solid #1f2140; border-radius: 16px; padding: 8px; }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+.card { background: #101227; border: 1px solid #1f2140; border-radius: 16px; padding: 18px 22px; display: grid; gap: 4px; }
+.card h2 { margin: 0; font-size: 13px; color: #9ca3c8; font-weight: 600; letter-spacing: .04em; }
+.card strong { font-size: 30px; }
+.card span { color: #9ca3c8; font-size: 13px; }

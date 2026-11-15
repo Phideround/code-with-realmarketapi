@@ -1,0 +1,18 @@
+# Dependencies and build output
+node_modules/
+dist/
+.venv/
+__pycache__/
+bin/
+obj/
+
+# Local config and secrets (copy the .env.example files instead)
+.env
+.env.local
+*.local
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

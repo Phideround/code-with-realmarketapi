@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bullion Weekly</title>
+  <style>
+    body { margin: 0; font: 17px/1.7 Georgia, serif; color: #1f2937; background: #faf7f0; }
+    header { padding: 28px 64px; border-bottom: 1px solid #e7e0cf; font: 700 26px system-ui, sans-serif; letter-spacing: -.02em; }
+    header span { color: #b8860b; }
+    main { display: grid; grid-template-columns: 1fr 300px; gap: 56px; max-width: 1100px; margin: 48px auto; padding: 0 32px; }
+    h1 { font: 700 40px/1.2 system-ui, sans-serif; margin: 0 0 16px; letter-spacing: -.02em; }
+    .meta { color: #8a7f6a; font: 14px system-ui, sans-serif; margin-bottom: 28px; }
+    aside h3 { font: 600 13px system-ui, sans-serif; letter-spacing: .12em; color: #8a7f6a; margin: 0 0 14px; }
+  </style>
+</head>
+<body>
+  <header>Bullion <span>Weekly</span></header>
+  <main>
+    <article>
+      <h1>Why gold keeps hitting new highs</h1>
+      <div class="meta">Market notes · 6 min read</div>
+      <p>Central bank buying, a softer dollar and steady safe-haven demand have kept gold firmly bid this year.
+        Every dip has found buyers, and the metal now trades above levels many analysts thought were years away.</p>
+      <p>In this week's notes we look at what's driving demand, where the key levels sit, and what could change
+        the trend. Keep an eye on the live price in the sidebar while you read.</p>
+    </article>
+    <aside>
+      <h3>LIVE GOLD PRICE</h3>
+      <div class="rma-ticker" data-symbol="XAUUSD" data-api-key="YOUR_API_KEY"></div>
+    </aside>
+  </main>
+  <script src="ticker.js" defer></script>
+</body>
+</html>
