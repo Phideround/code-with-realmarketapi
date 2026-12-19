@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "realmarketapi-trading-decision": {
+      "source": "Phideround/realmarketapi-agent-skills",
+      "commit": "c887aae46f15e7d70ea9bad286b3bae1d9e165eb",
+      "sourceType": "github",
+      "skillPath": "skills/realmarketapi-trading-decision/SKILL.md",
+      "computedHash": "a8f9abfe6ed583e887368445f480a76e2cefc0b8891f512396d5f2d7d872cb48"
+    }
+  }
+}
